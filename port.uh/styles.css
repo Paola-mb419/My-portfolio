@@ -1,0 +1,101 @@
+/* styles.css */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Lato&display=swap');
+
+/* CSS Variables for Colors */
+:root {
+    --primary-color: #708238; /* Olive Green */
+    --secondary-color: #FFFFFF; /* White */
+    --accent-color: #333333; /* Charcoal Grey */
+    --light-accent: #F7F6F2; /* Light Beige */
+    --text-color: #333333; /* Dark grey for readability */
+}
+
+/* Global Reset and Body Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif; /* Body text font */
+    background-color: var(--secondary-color); /* White background */
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0 auto;
+    max-width: 1200px; /* Limit width for minimalism */
+    padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif; /* Headings font */
+    color: var(--primary-color); /* Olive Green */
+    margin-bottom: 20px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: var(--secondary-color);
+    padding: 15px;
+    border-bottom: 1px solid var(--primary-color);
+    text-align: center;
+}
+
+nav a {
+    color: var(--primary-color);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    margin: 40px 0; /* White space between sections */
+    padding: 20px;
+    background-color: var(--light-accent); /* Light Beige for subtle separation */
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn {
+    background-color: var(--primary-color); /* Olive Green */
+    color: var(--secondary-color); /* White */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #808000; /* Slightly darker olive green */
+}
+
+/* Icons - Using Font Awesome or similar */
+i {
+    color: var(--primary-color); /* Olive Green for icons */
+    margin-right: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+    section {
+        margin: 20px 0;
+    }
+}
